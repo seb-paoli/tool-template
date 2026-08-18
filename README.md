@@ -24,9 +24,8 @@ It has vocation to evolve especially if I learn a new programming language.
 
 ## License 🔑
 
-MIT License
-Copyright (c) 2026 Sebastien Paoli
-See file LICENSE for more information about the license.
+MIT License Copyright (c) 2026 Sebastien Paoli See file LICENSE
+for more information about the license.
 
 ## Available Tools 🛠️
 
